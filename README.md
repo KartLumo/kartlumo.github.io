@@ -18,6 +18,8 @@ For GitHub Pages, upload the extracted contents to the repository root, includin
 
 ### Publish a lesson
 
+This edition includes eight original MP4s in `assets/media/lessons/`. All eight use Azerbaijani and English on-screen text. The Russian interface supplies translated lesson titles and descriptions.
+
 Add authentic files to `assets/media/`. In `academyLessons` in `assets/content.js`, set the lesson's `thumbnail` to a poster path if you have one, and replace `media: null` with an object such as:
 
 ```js
@@ -37,5 +39,7 @@ Use valid WebVTT files and serve them from the same origin when possible. A dire
 ### Add project materials
 
 Set `facility.photo`, `facility.logo`, `facility.documentation`, `founderPhoto` and `contactEmail` once approved assets and a project inbox are available. The facility website is editable in the same file. Use accurate photos from the project for the facility and founder sections.
+
+Baku Karting & Event Center's venue description and logo source are its [official club page](https://baku-karting.az/bizim-club/). The project photos and the first-person founder account were supplied by Hasan Habibzada. The daily viewing range in the founder account is his estimate.
 
 Each impact figure needs a numeric `value`, `verified: true` and a recorded `source` describing where the value was verified. Until all three are supplied, the dashboard displays a verification status for the metric. The category total reads from the Academy catalogue.
