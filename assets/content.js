@@ -7,7 +7,7 @@ const kartLumoSettings = {
     logo: "assets/media/baku-karting-logo.png",
     documentation: ""
   },
-  founderPhoto: "assets/media/hasan-habibzada.jpeg",
+  founderPhoto: "assets/media/hasan-founder-racing.webp",
   // A number is displayed only when verified is true and a source has been recorded.
   statistics: [
     { key: "published", value: 8, verified: true, source: "Eight original clips supplied by KartLumo and available in the Safety Academy." },
@@ -121,7 +121,7 @@ const kartLumoCopy = {
     placeholderNote: "This animation will appear here when it is published.",
     externalWatch: "Open video", mediaError: "This video could not be loaded. Try opening it directly.",
     captionsEnglish: "English", captionsAzerbaijani: "Azerbaijani", captionsRussian: "Russian",
-    docsOpen: "Project documentation", venueAlt: "Trackside briefing area with a screen and flags at Baku Karting & Event Center", venueLogo: "Baku Karting & Event Center logo", founderAlt: "Hasan Habibzada standing beside go-karts",
+    docsOpen: "Project documentation", venueAlt: "Trackside briefing area with a screen and flags at Baku Karting & Event Center", venueLogo: "Baku Karting & Event Center logo", founderAlt: "Hasan Habibzada driving a black and red kart on a race track.",
     published: "Published animations", drivers: "Drivers reached", screenings: "Educational screenings", facilities: "Participating karting facilities", pendingMetric: "Awaiting verification"
   },
   az: {
@@ -158,7 +158,7 @@ const kartLumoCopy = {
     trackCopy: "KartLumo animasiyaları Baku Karting & Event Center-də trasın yanındakı monitorda nümayiş olunur. Ziyarətçilər yürüşü gözləyərkən trasda baş verə biləcək vəziyyətlərə baxa və suallarını rəsmi təlimat zamanı verə bilərlər.",
     trackDetails: "Hər sessiya mərkəzin rəsmi təhlükəsizlik təlimatına və təlimatçıların göstərişlərinə uyğun keçirilir.",
     venueWebsite: "Mərkəzin saytına keç", facilityPhoto: "Trasın fotoları gözlənilir", docsPending: "Layihə sənədləri gözlənilir", docsOpen: "Layihə sənədləri",
-    venueAlt: "Baku Karting & Event Center-də ekran və bayraqlar olan tras kənarındakı təlimat sahəsi", venueLogo: "Baku Karting & Event Center-in loqosu", founderAlt: "Kartların yanında dayanan Hasan Habibzada",
+    venueAlt: "Baku Karting & Event Center-də ekran və bayraqlar olan tras kənarındakı təlimat sahəsi", venueLogo: "Baku Karting & Event Center-in loqosu", founderAlt: "Trasda qara-qırmızı kart sürən Hasan Habibzada.",
     impactTitle: "Animasiyadan daha artığı.", impactCopy: "İlk sessiyaya hazırlaşan sürücü üçün dörd təhlükəsizlik mövzusu.",
     categoryCount: "Təhlükəsizlik kateqoriyası", visualFirst: "Vizual öyrənmə", beginnerFirst: "Yeni sürücülər üçün təhsil", aiAnimation: "Süni intellektlə animasiya",
     published: "Yayımlanmış animasiyalar", drivers: "Əhatə olunan sürücülər", screenings: "Maarifləndirici nümayişlər", facilities: "İştirak edən kartinq mərkəzləri",
@@ -208,7 +208,7 @@ const kartLumoCopy = {
     trackCopy: "Анимации KartLumo идут на мониторе рядом с трассой Baku Karting & Event Center. Пока посетители ждут заезда, они могут посмотреть, как выглядят разные ситуации на трассе, и задать свои вопросы на официальном инструктаже.",
     trackDetails: "На каждом заезде действуют правила центра и указания инструкторов.",
     venueWebsite: "Открыть сайт центра", facilityPhoto: "Фотографии трассы готовятся", docsPending: "Документация проекта готовится", docsOpen: "Документация проекта",
-    venueAlt: "Зона инструктажа с экраном и флагами рядом с трассой Baku Karting & Event Center", venueLogo: "Логотип Baku Karting & Event Center", founderAlt: "Хасан Хабибзаде рядом с картами",
+    venueAlt: "Зона инструктажа с экраном и флагами рядом с трассой Baku Karting & Event Center", venueLogo: "Логотип Baku Karting & Event Center", founderAlt: "Хасан Хабибзаде за рулём чёрно-красного карта на трассе.",
     impactTitle: "Больше, чем анимация.", impactCopy: "Четыре темы по безопасности, которые помогут новичку подготовиться к первому заезду.",
     categoryCount: "Категории безопасности", visualFirst: "Наглядное обучение", beginnerFirst: "Обучение для начинающих", aiAnimation: "Анимация с помощью ИИ",
     published: "Опубликованные анимации", drivers: "Охват пилотов", screenings: "Образовательные показы", facilities: "Участвующие картинг-центры",
